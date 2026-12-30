@@ -49,4 +49,5 @@ O     → At most
 '''
 print('keerthi')
 print('navya')
-print("choti")
+print("choti") 
+print("manasa")
